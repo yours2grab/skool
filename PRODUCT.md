@@ -134,6 +134,11 @@ and check with Nelly's `read_method_file("skool/SKILL.md")`.
   message; the Kit setup, already in use by members, is skipped the same way (1 of 2), so this comes from
   the test chat, not from the Skool method.
 
+### 2026-12-14, test until all green (09:25 to 09:40 Bali)
+- Fixes, each deployed and retested with 12 member chats (3 member types x 2 runs x 2 modes: tools visible, tools behind search): Skool route in the first lines of the connector instructions (b6a1877); set_up_my_skool description leads with when to call it (04e48b9; the first deploy timed out at Vercel, redeployed 09:32); rules 8 (sign-up link always Virgil's) and 9 (one question or click in every message) (df55686); approvals one click per message (8fa3bc7, live 09:38:55).
+- Test opener "Hi Nelly" before the Skool question, as members talk to Nelly inside The Launch Room project. Cold questions to a Claude that never met Nelly skip the tool now and then; the Kit setup does the same.
+- Final run 09:40 Bali: 12 of 12 chats green, 36 of 36 Skool turns green, set_up_my_skool called on the Skool question 12 of 12, affiliate link given at sign-up 4 of 4.
+
 ---
 
 ## Open
