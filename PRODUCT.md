@@ -119,10 +119,25 @@ and check with Nelly's `read_method_file("skool/SKILL.md")`.
   (dpl_GGcADUPnbcpZqypXpGeNzNHYvMBD), checked live again.
 - Public repo https://github.com/yours2grab/skool created with SKILL.md, 08:58 Bali.
 
+### 2026-12-14, member chat test (09:10 to 09:23 Bali)
+- Test harness: fresh Claude chats on the Mac with only the live Nelly connector, no CLAUDE.md, Claude playing
+  a member. Three chats: a new member who wants a community, a member who has Skool and wants paid levels,
+  a member with 5 people waiting to join. Checks: set_up_my_skool called first, affiliate link at sign-up,
+  one step per message, no dashes.
+- Round 1: new member and running green; the member with Skool got a long guide from general knowledge.
+- Fixes (commits 7ca99bb and 6e16b28, live 09:21:58 Bali): Skool added to NELLY FIRST with the route to
+  set_up_my_skool at the top of the connector instructions (the end of the instructions gets cut off in the
+  chat apps); HAND STEPS now cover Skool; the method got "YOUR FIRST MESSAGE" (one question or one click)
+  and the existing-group branch goes straight to the asked step.
+- Round 3, every tool visible (as claude.ai loads a connector): 6 of 6 chats green, twice each.
+- With the test chat's tool search on (tools hidden until searched), Nelly is sometimes skipped on the first
+  message; the Kit setup, already in use by members, is skipped the same way (1 of 2), so this comes from
+  the test chat, not from the Skool method.
+
 ---
 
 ## Open
 
 - The Kit sign-up step promises a reward (a Kit Loom audit). The Skool step has none. Add one line
   only when Virgil names a reward.
-- Not yet tried end to end in a fresh member chat.
+- Not yet tried by a real member in the claude.ai app.

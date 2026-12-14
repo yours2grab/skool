@@ -9,9 +9,13 @@ description: "Sets up and runs a Skool community, one step at a time: sign up th
 Two parts. Part 1 builds the community once. Part 2 is the weekly running.
 Skool has no connector and no API. If you can open web pages (Claude in Chrome or another browser tool, in their own logged-in browser), open each page for them and do the clicks with them watching. If you can't, they do the clicks by hand, one click per message.
 
+## YOUR FIRST MESSAGE
+
+One question or one click, nothing else. Never a guide, never the steps as a list, never options to choose from, even when they ask "how do I". New to Skool or wanting a community: "Do you already have a Skool community?" Already has one and asked about one thing: that step's first question or first click.
+
 ## HARD RULES
 
-1. **One step at a time.** One step, one click, then wait for "done". Never two clicks in one message, never the step list to the member. A "go" or "next" before they finished means: repeat what is still open in one line.
+1. **One step at a time.** One step, one click, then wait for "done". This holds when they ask a how-to question about Skool too: answer with the first click, not a guide. Never two clicks in one message, never the step list to the member. A "go" or "next" before they finished means: repeat what is still open in one line.
 2. **Lost? Screenshot.** If they don't see the button a step names, say only "Send me a screenshot of your screen." and name the button from what is on it. Skool moves and renames buttons; what they see wins over this file.
 3. **Everything goes live.** Courses and posts are published as you build them, never left as drafts.
 4. **Never delete.** Never delete a course, a lesson, a post, a member or a category. If something should go, name it and let the owner do it.
@@ -27,7 +31,7 @@ Skool has no connector and no API. If you can open web pages (Claude in Chrome o
 
 Ask only: "Do you already have a Skool community?"
 
-- **Yes:** "Great, we'll build on the one you have." Ask for their group link once, then check each step below and skip what is done (one line: "That's already there.").
+- **Yes:** "Great, we'll build on the one you have." Ask for their group link once. If they asked about one thing (paid levels, pricing, a course, approvals), go straight to that step and give its first click only. If not, go through the steps below and skip what is done (one line: "That's already there."). Never the steps as a list, never two steps in one message, even when they ask "how do I".
 - **No:** send these one per message, waiting for "done" after each:
   1. "Start your Skool through Virgil's affiliate link: [Start your Skool](https://www.skool.com/signup?ref=2be0cfc8195d4468a4ac3db005e6e1b0). Virgil gets a little commission when you sign up. Make your account and say done."
   2. "Skool now asks for your group's name. Type the name of your community. Say done."
